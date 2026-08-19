@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="form-header">
+            <h1>Career Application</h1>
+            <p>Take the first step towards your dream job ✨</p>
+        </div>
+
+        <form id="jobForm">
+
+            <!-- Personal Details -->
+            <div class="section">
+                <h2>👤 Personal Details</h2>
+
+                <div class="input-row">
+                    <div class="input-box">
+                        <label>First Name</label>
+                        <input type="text" id="firstName" placeholder="Enter first name">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Last Name</label>
+                        <input type="text" id="lastName" placeholder="Enter last name">
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-box">
+                        <label>Email Address</label>
+                        <input type="email" id="email" placeholder="example@email.com">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter phone number">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job Details -->
+            <div class="section">
+                <h2>💼 Job Details</h2>
+
+                <div class="input-row">
+                    <div class="input-box">
+                        <label>Position Applying For</label>
+                        <select id="position">
+                            <option value="">Select Position</option>
+                            <option>Frontend Developer</option>
+                            <option>Backend Developer</option>
+                            <option>Full Stack Developer</option>
+                            <option>UI/UX Designer</option>
+                            <option>Software Engineer</option>
+                            <option>Data Analyst</option>
+                        </select>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Experience Level</label>
+                        <select id="experience">
+                            <option value="">Select Experience</option>
+                            <option>Fresher</option>
+                            <option>0 - 1 Years</option>
+                            <option>1 - 3 Years</option>
+                            <option>3 - 5 Years</option>
+                            <option>5+ Years</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="section">
+                <h2>⚡ Your Skills</h2>
+
+                <div class="skills">
+                    <label class="skill">
+                        <input type="checkbox" name="skills" value="HTML">
+                        HTML
+                    </label>
+
+                    <label class="skill">
+                        <input type="checkbox" name="skills" value="CSS">
+                        CSS
+                    </label>
+
+                    <label class="skill">
+                        <input type="checkbox" name="skills" value="JavaScript">
+                        JavaScript
+                    </label>
+
+                    <label class="skill">
+                        <input type="checkbox" name="skills" value="Java">
+                        Java
+                    </label>
+
+                    <label class="skill">
+                        <input type="checkbox" name="skills" value="Python">
+                        Python
+                    </label>
+
+                    <label class="skill">
+                        <input type="checkbox" name="skills" value="UI UX">
+                        UI/UX
+                    </label>
+                </div>
+            </div>
+
+            <!-- Resume -->
+            <div class="section">
+                <h2>📄 Upload Resume</h2>
+
+                <div class="upload-box">
+                    <input type="file" id="resume" accept=".pdf,.doc,.docx">
+                    <p id="fileName">No file selected</p>
+                </div>
+            </div>
+
+            <!-- Cover Letter -->
+            <div class="section">
+                <h2>📝 Why Should We Hire You?</h2>
+                <textarea id="message"
+                    placeholder="Tell us briefly about yourself and why you are suitable for this role..."></textarea>
+            </div>
+
+            <div class="agreement">
+                <input type="checkbox" id="agree">
+                <label for="agree">
+                    I confirm that the information provided is correct.
+                </label>
+            </div>
+
+            <button type="submit">Submit Application 🚀</button>
+
+            <p id="successMessage"></p>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
